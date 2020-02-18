@@ -1,4 +1,5 @@
-- [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Home)
+- [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
+  - [`AppFactoryOptions`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
 - [`StateEntry`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Home)
 - [Included implementations of `StateEntry`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Home)
   - [`lang`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Home)
