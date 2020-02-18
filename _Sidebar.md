@@ -1,3 +1,3 @@
-- [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
-  - [`AppFactoryOptions`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory#appfactoryoptions)
-    - [`Wrapper`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory#appfactoryoptions)
+- [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#appfactory)
+  - [`AppFactoryOptions`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#appfactoryoptions)
+    - [`Wrapper`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#wrapper)
