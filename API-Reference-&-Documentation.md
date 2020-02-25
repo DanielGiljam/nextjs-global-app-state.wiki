@@ -10,11 +10,22 @@ Function that returns a [Next.js custom App component](https://nextjs.org/docs/a
 
 ```ts
 interface AppFactoryOptions {
+  stringResourcesPath?: string;
   Wrapper?: typeof React.ReactNode;
 }
 ```
 
 All fields are optional.
+
+### `stringResourcesPath`
+
+A string which represents a URL pointing to a path where string resources can be fetched from. For example _http://localhost:3000/string-resources/_ or _https://example.domain/path-to-strings/_. The `stringResourcesPath` is used internally like this to fetch string resources:
+
+```js
+// languageCode can be "en", "zh", "es", etc.
+fetch(`${stringResourcesPath}${languageCode}.json`)
+    .then(...
+```
 
 ### `Wrapper`
 
