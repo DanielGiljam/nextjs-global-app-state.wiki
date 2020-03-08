@@ -1,4 +1,4 @@
-# Documentation | Next.js Global App State
+Welcome to Next.js Global App State's documentation!
 
 Table of contents:
 
