@@ -8,7 +8,7 @@ Table of contents:
 - Importing the library
   - Optimizing bundle size
 - Functions and interfaces
-  - `appFactory`
-  - `GlobalAppStatePropertyParameters`
-  - `lang`
-  - `theme`
+  - [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
+  - [`GlobalAppStatePropertyParameters`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters)
+  - [`lang`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang)
+  - [`theme`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/theme)

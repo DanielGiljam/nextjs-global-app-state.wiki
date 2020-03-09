@@ -1,4 +1,0 @@
-- [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#appfactory)
-  - [`AppFactoryOptions`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#appfactoryoptions)
-    - [`stringResourcesPath`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#stringresourcespath)
-    - [`Wrapper`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation#wrapper)
