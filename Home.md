@@ -3,10 +3,10 @@ Welcome to Next.js Global App State's documentation!
 ###### Table of Contents
 
 - Concept and design
-  - Create your own global app state property
-  - Global app state life-cycle and paradigms
+  - [Create your own global app state property](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Create-Your-Own-Global-App-State-Property)
+  - [Global app state life-cycle and paradigms](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Global-App-State-Life-Cycle-And-Paradigms)
 - Importing the library
-  - Optimizing bundle size
+  - [Optimizing bundle size](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Optimizing-Bundle-Size)
 - Functions and interfaces
   - [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
   - [`GlobalAppStatePropertyParameters`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters)
