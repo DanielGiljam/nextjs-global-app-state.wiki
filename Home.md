@@ -12,3 +12,7 @@ Table of contents:
   - [`GlobalAppStatePropertyParameters`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters)
   - [`lang`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang)
   - [`theme`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/theme)
+
+Documentation for previous versions:
+
+- [v1.0.0](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation/42d2ef9d3896d910550d9315abdbe578dc0eb8c5)
