@@ -1,12 +1,10 @@
-# `appFactory`
-
 ```ts
 function appFactory(options?: AppFactoryOptions): App;
 ```
 
 Function that returns a [Next.js custom App component][`app`]. Takes an optional argument where you can specify options to customize the output of the factory.
 
-## `AppFactoryOptions`
+### `AppFactoryOptions`
 
 ```ts
 interface AppFactoryOptions {
@@ -18,15 +16,15 @@ interface AppFactoryOptions {
 
 All fields are optional.
 
-### `Head`
+#### `Head`
 
 You can pass a [`Head`] component here that will be included in every page.
 
-### `Wrapper`
+#### `Wrapper`
 
 Any component that wraps its children. Here you can inject UI that persists across all the site's pages.
 
-For example:
+##### Example
 
 ```jsx
 import appFactory from "nextjs-global-app-state";
@@ -46,7 +44,7 @@ function Wrapper({ children }) {
 export default appFactory({ Wrapper });
 ```
 
-### `properties`
+#### `properties`
 
 An array of objects describing the global app state properties that the [`appFactory`] will implement into the [`App`] component. Read the documentation for the [`GlobalAppStatePropertyParameters`](TypeScript) interface for what the objects should look like.
 
