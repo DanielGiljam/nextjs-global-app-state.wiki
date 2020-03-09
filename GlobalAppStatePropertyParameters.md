@@ -222,7 +222,7 @@ An object literal representation of cookies.
 
 ##### Example
 
-The cookie string `"lang=en; theme=auto"` would be represented as `{lang: "en", theme: "auto"}`.
+The cookie string `"lang=en; theme=auto"` would be represented as `{ lang: "en", theme: "auto" }`.
 
 ### `CookieConsent`
 
