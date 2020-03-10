@@ -2,7 +2,7 @@
 function lang(options: LangOptions): GlobalAppStatePropertyParameters;
 ```
 
-A ready-made global app state property which constitutes in a minimal yet powerful internationalization solution. It also serves as an example of what can be accomplished with the interface exposed by [`nextjs-global-app-state`] for creating global app state properties, since it utilizes the same interface to achieve all of its functionality. To use [`lang`], call it with a [`LangOptions`] object. [`lang`] returns a [`GlobalAppStatePropertyParameters`] object which you can then pass to the [`appFactory`] function as an element in the [`properties`] array.
+A ready-made global app state property which constitutes a minimal yet powerful internationalization solution. It also serves as an example of what can be accomplished with the interface exposed by [`nextjs-global-app-state`] for creating global app state properties, since it utilizes the same interface to achieve all of its functionality. To use [`lang`], call it with a [`LangOptions`] object. [`lang`] returns a [`GlobalAppStatePropertyParameters`] object which you can then pass to the [`appFactory`] function as an element in the [`properties`] array.
 
 ##### Features
 
