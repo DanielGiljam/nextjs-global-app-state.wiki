@@ -11,7 +11,7 @@ Welcome to Next.js Global App State's documentation!
   - [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
   - [`GlobalAppStatePropertyParameters`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters)
   - [`lang`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang)
-  - [`theme`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/theme) (_no docs written yet_)
+  - [`theme`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/theme)
 
 ###### Documentation for Previous Versions
 
