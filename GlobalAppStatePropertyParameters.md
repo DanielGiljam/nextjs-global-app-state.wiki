@@ -132,7 +132,7 @@ Type: `function`
 function serverSide(): Set<any> | Promise<Set<any>>;
 ```
 
-A function for retrieving the set of values server-side. The function can be either synchronously or asynchronously, it's up to you.
+A function for retrieving the set of values server-side. The function can be either synchronous or asynchronous, it's up to you.
 
 #### `getValues.clientSide`
 
@@ -142,7 +142,7 @@ Type: `function`
 function clientSide(): Set<any> | Promise<Set<any>>;
 ```
 
-A function for retrieving the set of values client-side. The function can be either synchronously or asynchronously, it's up to you.
+A function for retrieving the set of values client-side. The function can be either synchronous or asynchronous, it's up to you.
 
 ### `setValue`
 
@@ -166,7 +166,7 @@ A function that gets invoked when the state of your global app state property is
 
 Type: `object`
 
-An object literal. Lets you link your global app state property to a [`React.Context`], such that the state of your global app state property controls what data is in the [`Context`]. If [`controlContext`] is defined, [`controlContext.Context`] and/or [`controlContext.ContextProvider`] must also be defined.
+An object literal. Lets you link your global app state property to a [`React.Context`], such that the state of your global app state property controls what data is in the [`Context`][`React.Context`]. If [`controlContext`] is defined, [`controlContext.Context`] and/or [`controlContext.ContextProvider`] must also be defined.
 
 ##### Example
 
