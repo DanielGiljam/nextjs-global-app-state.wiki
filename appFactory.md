@@ -10,7 +10,8 @@ Function that returns a [Next.js custom App component][`app`]. Takes an optional
 interface AppFactoryOptions {
   Head?: ReactNode;
   Wrapper?: (props: { children: ReactNode }) => JSX.Element;
-  properties: GlobalAppStatePropertyParameters[];
+  getInitialProps?: (appContext: AppContext) => Promise<AppInitialProps>;
+  properties?: GlobalAppStatePropertyParameters[];
 }
 ```
 
@@ -44,11 +45,16 @@ function Wrapper({ children }) {
 export default appFactory({ Wrapper });
 ```
 
+#### `getInitialProps`
+
+A [`getInitialProps`] function for the [`App`] component.
+
 #### `properties`
 
-An array of objects describing the global app state properties that the [`appFactory`] will implement into the [`App`] component. Read the documentation for the [`GlobalAppStatePropertyParameters`](TypeScript) interface for what the objects should look like.
+An array of objects describing the global app state properties that [`appFactory`] will implement into the [`App`] component. Read the documentation for [`GlobalAppStatePropertyParameters`] for more what the objects should look like.
 
 [`appfactory`]: #appFactory
 [`globalappstatepropertyparameters`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters
 [`app`]: https://nextjs.org/docs/advanced-features/custom-app
 [`head`]: https://nextjs.org/docs/api-reference/next/head
+[`getinitialprops`]: https://nextjs.org/docs/api-reference/data-fetching/getInitialProps
