@@ -153,10 +153,10 @@ function setValue(
   values: Set<any>,
   cookieConsent: CookieConsent,
   value: any
-): void | Promise<void>;
+): Promise<void>;
 ```
 
-A function that gets invoked when the state of your global app state property is explicitly changed. The function can be either synchronous or asynchronous, it's up to you. You can expect that following arguments are passed to the function:
+A function that gets invoked when the state of your global app state property is explicitly changed. The function must be asynchronous. You can expect that following arguments are passed to the function:
 
 - `values`<br>A set of values enumerating the states that are regarded as valid states for your global app state property
 - `cookieConsent`<br>Indicates whether the client has given consent to cookies or not (see [`CookieConsent`])
