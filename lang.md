@@ -20,11 +20,11 @@ A ready-made global app state property which constitutes a minimal yet powerful 
 ```ts
 interface LangOptions {
   defaultLang: string;
-  defaultSupportedLanguages: Set<string>;
-  getStrings: (lang: string) => Promise<Strings>;
+  defaultSupportedLanguages: string[];
+  getStrings: (lang: string) => Strings | Promise<Strings>;
   getSupportedLanguages?: {
-    serverSide?(): Promise<Set<string>>;
-    clientSide?(): Promise<Set<string>>;
+    serverSide?(): string[] | Promise<string[]>;
+    clientSide?(): string[] | Promise<string[]>;
   };
 }
 ```
@@ -33,11 +33,22 @@ All fields are required, except [`getSupportedLanguages`] and its fields.
 
 #### `defaultLang`
 
-Get forwarded to [`GlobalAppStatePropertyParameters.defaultValue`].
+A default language (specified as a lang code) to fall back to if both restoring language preference and auto-detecting language was unsuccessful. [`defaultLang`] must exist in [`defaultSupportedLanguages`].
+
+Alias for [`GlobalAppStatePropertyParameters.defaultValue`].
+
+##### Remarks
+
+The string resources for your default language is expected to be the most complete string resource set. [`lang`] has a built-in feature where if translations (string resource sets for other languages than the default language) are incomplete or differ in structure, [`lang`] fills out any missing parts with corresponding parts from the string resource set for your default language and removes any other kinds of differences in structure. This is good for a number of reasons.
+
+1. It allows for having partial translations without any additional implementations
+2. It also acts as a fail-safe — blocking potentially flawed string resource sets from breaking the code. In the code, you can always rely on the string resources to have the structure of the string resources for your default language.
 
 #### `defaultSupportedLanguages`
 
-Gets forwarded to [`GlobalAppStatePropertyParameters.defaultValues`].
+An array of lang codes representing the languages that your site/application supports.
+
+Alias for [`GlobalAppStatePropertyParameters.defaultValues`].
 
 #### `getStrings`
 
@@ -45,11 +56,13 @@ Gets forwarded to [`GlobalAppStatePropertyParameters.defaultValues`].
 function getStrings(lang: string): Strings | Promise<Strings>;
 ```
 
-Gets forwarded to [`GlobalAppStatePropertyParameters.controlContext.transformValue`]. The return value must be a [`Strings`] object.
+A function that retrieves string resources. The function can either be synchronous or asynchronous, it's up to you.
 
 #### `getSupportedLanguages`
 
-Gets forwarded to [`GlobalAppStatePropertyParameters.getValues`].
+An object literal containing functions that retrieve arrays of lang codes representing the languages that you site/application supports. The arrays returned by these functions override [`defaultSupportedLanguages`].
+
+Alias for [`GlobalAppStatePropertyParameters.getValues`], so the shape of [`getSupportedLanguages`] must comply with the shape of [`GlobalAppStatePropertyParameters.getValues`].
 
 ## Miscellaneous Functions
 
@@ -66,13 +79,15 @@ A [React Hooks] -style function which returns string resources.
 ### `Strings`
 
 ```ts
-type Strings = { [key: string]: string & Strings & Strings[] };
+type Strings = { [key: string]: string & string[] & Strings & Strings[] };
 ```
 
 Describes the shape of string resources.
 
 [`lang`]: #lang
 [`langoptions`]: #LangOptions
+[`defaultlang`]: #defaultLang
+[`defaultsupportedlanguages`]: #defaultSupportedLanguages
 [`getstrings`]: #getStrings
 [`getsupportedlanguages`]: #getSupportedLanguages
 [`usestrings`]: #useStrings
