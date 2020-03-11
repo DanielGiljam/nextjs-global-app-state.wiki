@@ -39,9 +39,9 @@ A default state value for your global app state property to fall back to if all 
 
 ### `defaultValues` (required)
 
-Type: `Set<any>`
+Type: `any[]`
 
-A set of values enumerating the states that will be regarded as valid states for your global app state property to be in.
+An array of values enumerating the states that will be regarded as valid states for your global app state property to be in.
 
 ##### Example
 
@@ -49,7 +49,7 @@ In the case of [`theme`], the [`defaultValues`] are `"auto"`, `"light"` and `"da
 
 ##### Remarks
 
-You've just encountered the library's biggest limitation at the moment. As of now, allowing a global app state property to have any value as its state isn't natively supported. Neither are other forms of validating state values such as dynamic validation functions. But these are features that will soon be added.
+You've just encountered the library's biggest limitation at the moment. As of now, allowing a global app state property to have any value as its state isn't natively supported. Neither are other forms of validating state values such as dynamic validation functions. But these are features that will be added in the future.
 
 ### `keyPlural`
 
@@ -114,7 +114,7 @@ A function for initializing/restoring the state of your global app state propert
 
 Type: `object`
 
-An object literal containing functions that retrieve a set of values enumerating the states that will be regarded as valid states for your global app state property. The sets returned by these functions override the [`defaultValues`].
+An object literal containing functions that retrieve an array of values enumerating the states that will be regarded as valid states for your global app state property. The arrays returned by these functions override the [`defaultValues`].
 
 ##### Remarks
 
@@ -129,20 +129,20 @@ In [`lang`] you can supply [`getSupportedLanguages`] as an option, which basical
 Type: `function`
 
 ```ts
-function serverSide(): Set<any> | Promise<Set<any>>;
+function serverSide(): any[] | Promise<any[]>;
 ```
 
-A function for retrieving the set of values server-side. The function can either be synchronous or asynchronous, it's up to you.
+A function for retrieving the array of values server-side. The function can either be synchronous or asynchronous, it's up to you.
 
 #### `getValues.clientSide`
 
 Type: `function`
 
 ```ts
-function clientSide(): Set<any> | Promise<Set<any>>;
+function clientSide(): any[] | Promise<any[]>;
 ```
 
-A function for retrieving the set of values client-side. The function can either be synchronous or asynchronous, it's up to you.
+A function for retrieving the array of values client-side. The function can either be synchronous or asynchronous, it's up to you.
 
 ### `setValue`
 
@@ -217,9 +217,7 @@ Indicates that [`controlContext.transformValue`] is defined and returns or (if i
 ### `Cookies`
 
 ```ts
-type Cookies = {
-  [key: string]: string;
-};
+type Cookies = { [key: string]: string; };
 ```
 
 An object literal representation of cookies.
