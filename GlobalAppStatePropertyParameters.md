@@ -84,6 +84,7 @@ Type: `function`
 ```ts
 function serverSide(
   values: Set<any>,
+  defaultValue: any,
   cookies: Cookies,
   req: IncomingMessage
 ): any | Promise<any>;
@@ -92,6 +93,7 @@ function serverSide(
 A function for initializing/restoring the state of your global app state property server-side when performing a on-demand server-side render. The function must return a valid state value synchronously or asynchronously, it's up to you. You can expect that the following arguments are passed to the function:
 
 - `values`<br>A set of values enumerating the states that are regarded as valid states for your global app state property
+- `defaultValue`<br>This global app state property's [`defaultValue`]
 - `cookies`<br>An object literal representing any cookies sent with the client's request (see [`Cookies`])
 - `req`<br>The request itself (see documentation for [`IncomingMessage`])
 
