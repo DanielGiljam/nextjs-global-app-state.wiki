@@ -132,7 +132,7 @@ Type: `function`
 function serverSide(): Set<any> | Promise<Set<any>>;
 ```
 
-A function for retrieving the set of values server-side. The function can be either synchronous or asynchronous, it's up to you.
+A function for retrieving the set of values server-side. The function can either be synchronous or asynchronous, it's up to you.
 
 #### `getValues.clientSide`
 
@@ -142,7 +142,7 @@ Type: `function`
 function clientSide(): Set<any> | Promise<Set<any>>;
 ```
 
-A function for retrieving the set of values client-side. The function can be either synchronous or asynchronous, it's up to you.
+A function for retrieving the set of values client-side. The function can either be synchronous or asynchronous, it's up to you.
 
 ### `setValue`
 
@@ -190,7 +190,7 @@ Type: `function`
 function transformValue(value: any): any | Promise<any>;
 ```
 
-A transformation that is applied to the state value of your global app state property before it's placed into the [`Context`][`react.context`]. The transformation can be either synchronous or asynchronous, but if it's asynchronous, you have to indicate it using the [`controlContext.isAsync`] flag.
+A transformation that is applied to the state value of your global app state property before it's placed into the [`Context`][`react.context`]. The transformation can either be synchronous or asynchronous, but if it's asynchronous, you have to indicate it using the [`controlContext.isAsync`] flag.
 
 ##### Example
 
