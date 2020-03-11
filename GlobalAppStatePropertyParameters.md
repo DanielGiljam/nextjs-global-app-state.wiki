@@ -176,6 +176,8 @@ An object literal. Lets you link your global app state property to a [`React.Con
 
 Type: [`React.Context`]
 
+A [`React.Context`].
+
 #### `controlContext.ContextProvider`
 
 Type: [`React.Context.Provider`]
