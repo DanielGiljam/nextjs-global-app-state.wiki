@@ -1,6 +1,6 @@
 Welcome to Next.js Global App State's documentation!
 
-###### Table of Contents
+#### Table of Contents
 
 - Concept and design
   - [Create your own global app state property](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Create-Your-Own-Global-App-State-Property) (_coming soon!_)
@@ -13,7 +13,8 @@ Welcome to Next.js Global App State's documentation!
   - [`lang`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang)
   - [`theme`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/theme)
 
-###### Documentation for Previous Versions
+---
 
-- v2.0.0 (current)
-- [v1.0.0](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/API-Reference-&-Documentation/42d2ef9d3896d910550d9315abdbe578dc0eb8c5)
+This is the documentation for v2.0.0 of Next.js Global App State.
+
+To find the documentation for another version, check out the GitHub repository's [releases page](https://github.com/DanielGiljam/nextjs-global-app-state/releases).

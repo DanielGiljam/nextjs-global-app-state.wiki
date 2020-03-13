@@ -1,10 +1,18 @@
+[`lang`] in [`nextjs-global-app-state@2.0.0`][`nextjs-global-app-state`]
+
+```js
+import lang from "nextjs-global-app-state/lang";
+// or
+import { lang } from "nextjs-global-app-state";
+```
+
 ```ts
 function lang(options: LangOptions): GlobalAppStatePropertyParameters;
 ```
 
 A ready-made global app state property which constitutes a minimal yet powerful internationalization solution. It also serves as an example of what can be accomplished with the interface exposed by [`nextjs-global-app-state`] for creating global app state properties, since it utilizes the same interface to achieve all of its functionality. To use [`lang`], call it with a [`LangOptions`] object. [`lang`] returns a [`GlobalAppStatePropertyParameters`] object which you can then pass to the [`appFactory`] function as an element in the [`properties`] array.
 
-##### Features
+#### Features
 
 - Automatic language detection
   - Based on cookies and HTTP headers server-side
@@ -37,7 +45,7 @@ A default language (specified as a lang code) to fall back to if both restoring 
 
 Alias for [`GlobalAppStatePropertyParameters.defaultValue`].
 
-##### Remarks
+#### Remarks
 
 The string resources for your default language is expected to be the most complete string resource set. [`lang`] has a built-in feature where if translations (string resource sets for other languages than the default language) are incomplete or differ in structure, [`lang`] fills out any missing parts with corresponding parts from the string resource set for your default language and removes any other kinds of differences in structure. This is good for a number of reasons.
 
@@ -64,6 +72,8 @@ An object literal containing functions that retrieve arrays of lang codes repres
 
 Alias for [`GlobalAppStatePropertyParameters.getValues`], so the shape of [`getSupportedLanguages`] must comply with the shape of [`GlobalAppStatePropertyParameters.getValues`].
 
+---
+
 ## Miscellaneous Functions
 
 ### `useStrings`
@@ -73,6 +83,8 @@ function useStrings(): Strings;
 ```
 
 A [React Hooks] -style function which returns string resources.
+
+---
 
 ## Miscellaneous Types
 
@@ -84,7 +96,7 @@ type Strings = { [key: string]: string & string[] & Strings & Strings[] };
 
 Describes the shape of string resources.
 
-[`lang`]: #lang
+[`lang`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang
 [`langoptions`]: #LangOptions
 [`defaultlang`]: #defaultLang
 [`defaultsupportedlanguages`]: #defaultSupportedLanguages
@@ -99,6 +111,6 @@ Describes the shape of string resources.
 [`globalappstatepropertyparameters.getvalues`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters#getValues
 [`appfactory`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory
 [`properties`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory#properties
-[`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state
+[`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.0.0
 [react's context api]: https://reactjs.org/docs/context.html
 [react hooks]: https://reactjs.org/docs/hooks-intro.html
