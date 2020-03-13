@@ -49,7 +49,7 @@ function createTheme(themeType) {
 }
 ```
 
-Another example can be found in the repository's [`README.md`].
+Another example can be found in the [`README.md`].
 
 #### `ThemeProvider`
 
@@ -67,7 +67,7 @@ function ThemeProvider({ value, children }) {
 }
 ```
 
-Another example can be found in the repository's [`README.md`].
+Another example can be found in the [`README.md`].
 
 ---
 

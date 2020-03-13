@@ -8,6 +8,7 @@ Welcome to Next.js Global App State's documentation!
 - Importing the library
   - [Optimizing bundle size](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/Optimizing-Bundle-Size) (_coming soon!_)
 - Functions and interfaces
+  - [`withGlobalAppState`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/withGlobalAppState)
   - [`appFactory`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory)
   - [`GlobalAppStatePropertyParameters`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters)
   - [`lang`](https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang)
@@ -17,4 +18,4 @@ Welcome to Next.js Global App State's documentation!
 
 This is the documentation for v2.0.0 of Next.js Global App State.
 
-To find the documentation for another version, check out the GitHub repository's [releases page](https://github.com/DanielGiljam/nextjs-global-app-state/releases).
+To find the documentation for another version, check out [the releases page](https://github.com/DanielGiljam/nextjs-global-app-state/releases).
