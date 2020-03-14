@@ -8,7 +8,7 @@ const withGlobalAppState = require("nextjs-global-app-state/withGlobalAppState")
 function withGlobalAppState(nextConfig?: NextConfig): NextConfig;
 ```
 
-A [`next.config.js`] wrapper function. You must wrap you [`next.config.js`] using this function in order for [`nextjs-global-app-state`] to work. The function does very non-destructive and slight customizations to the [webpack] configuration so that [`nextjs-global-app-state`] is transpiled. Check out the [`README.md`] for an example of how to use it.
+A [`next.config.js`] wrapper function. You must wrap your [`next.config.js`] using this function in order for [`nextjs-global-app-state`] to work. The function does very non-destructive and slight customizations to the [webpack] configuration so that [`nextjs-global-app-state`] is included in the batch of modules that get transpiled. Check out the [`README.md`] for an example of how to use [`withGlobalAppState`].
 
 [`withglobalappstate`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/withGlobalAppState
 [`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.0.0
