@@ -20,7 +20,6 @@ Function that returns a [Next.js custom App component][`app`]. Takes an optional
 interface AppFactoryOptions {
   Head?: ReactNode;
   Wrapper?: (props: { children: ReactNode }) => JSX.Element;
-  getInitialProps?: (appContext: AppContext) => Promise<AppInitialProps>;
   properties?: GlobalAppStatePropertyParameters[];
 }
 ```
@@ -54,10 +53,6 @@ function Wrapper({ children }) {
 
 export default appFactory({ Wrapper });
 ```
-
-#### `getInitialProps`
-
-A [`getInitialProps`] function for the [`App`] component.
 
 #### `properties`
 
