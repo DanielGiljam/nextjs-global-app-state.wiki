@@ -1,4 +1,4 @@
-[`theme`] in [`nextjs-global-app-state@2.0.0`][`nextjs-global-app-state`]
+[`theme`] in [`nextjs-global-app-state@2.1.0`][`nextjs-global-app-state`]
 
 ```js
 import theme from "nextjs-global-app-state/theme";
@@ -86,8 +86,8 @@ Another example can be found in the [`README.md`].
 [`globalappstatepropertyparameters.controlcontext.contextprovider`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters#controlContextContextProvider
 [`appfactory`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory
 [`properties`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory#properties
-[`readme.md`]: https://github.com/DanielGiljam/nextjs-global-app-state/blob/v2.0.0/REAMDE.md#Getting-Started
-[`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.0.0
+[`readme.md`]: https://github.com/DanielGiljam/nextjs-global-app-state/blob/v2.1.0/REAMDE.md#Getting-Started
+[`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.1.0
 [react's context api]: https://reactjs.org/docs/context.html
 [material-ui]: https://material-ui.com/
 [react hooks]: https://reactjs.org/docs/hooks-intro.html

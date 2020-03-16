@@ -1,4 +1,4 @@
-[`GlobalAppStatePropertyParameters`] in [`nextjs-global-app-state@2.0.0`]
+[`GlobalAppStatePropertyParameters`] in [`nextjs-global-app-state@2.1.0`]
 
 ---
 
@@ -113,6 +113,16 @@ A function for initializing/restoring the state of your global app state propert
 
 - `values`<br>A set of values enumerating the states that are regarded as valid states for your global app state property
 - `existingValue`<br>A pre-existing state value or the [`defaultValue`]
+
+### `onURLParam`
+
+Type: `boolean`
+
+Indicates that encountering a `urlParam` leads to the state of your global app state property becoming the value of that `urlParam`. Encountering a `urlParam` is a short way of saying that the `query` property of the argument passed to [`getInitialProps`] has a key that matches the key of your global app state property. Defaults to `false`.
+
+#### Example
+
+[`lang`] has enabled [`onURLParam`]. This means that if you append the URL with `?lang=en` (assuming `"en"` in a supported language), the language will be set to `"en"`.
 
 ### `getValues`
 
@@ -247,6 +257,7 @@ Indicates whether the client has given consent to cookies or not. If `true`, the
 [`initializevalue`]: #initializeValue
 [`initializevalue.serverside`]: #initializeValueServerSide
 [`initializevalue.clientside`]: #initializeValueClientSide
+[`onurlparam`]: #onURLParam
 [`getvalues`]: #getValues
 [`getvalues.serverside`]: #getValuesServerSide
 [`getvalues.clientside`]: #getValuesClientSide
@@ -262,8 +273,9 @@ Indicates whether the client has given consent to cookies or not. If `true`, the
 [`lang`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang
 [`getsupportedlanguages`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/lang#getSupportedLanguages
 [`theme`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/theme
-[`nextjs-global-app-state@2.0.0`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.0.0
+[`nextjs-global-app-state@2.1.0`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.1.0
 [`incomingmessage`]: https://nodejs.org/api/http.html#http_class_http_incomingmessage
+[`getinitialprops`]: https://nextjs.org/docs/api-reference/data-fetching/getInitialProps
 [`app`]: https://nextjs.org/docs/advanced-features/custom-app
 [next.js]: https://nextjs.org
 [`react.context`]: https://reactjs.org/docs/context.html

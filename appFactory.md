@@ -1,4 +1,4 @@
-[`appFactory`] in [`nextjs-global-app-state@2.0.0`]
+[`appFactory`] in [`nextjs-global-app-state@2.1.0`]
 
 ```js
 import appFactory from "nextjs-global-app-state/appFactory";
@@ -60,7 +60,7 @@ An array of objects describing the global app state properties that [`appFactory
 
 [`appfactory`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory
 [`globalappstatepropertyparameters`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters
-[`nextjs-global-app-state@2.0.0`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.0.0
+[`nextjs-global-app-state@2.1.0`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.1.0
 [`app`]: https://nextjs.org/docs/advanced-features/custom-app
 [`head`]: https://nextjs.org/docs/api-reference/next/head
 [`getinitialprops`]: https://nextjs.org/docs/api-reference/data-fetching/getInitialProps

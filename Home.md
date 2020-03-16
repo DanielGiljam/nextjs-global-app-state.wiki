@@ -16,6 +16,6 @@ Welcome to Next.js Global App State's documentation!
 
 ---
 
-This is the documentation for v2.0.0 of Next.js Global App State.
+This is the documentation for v2.1.0 of Next.js Global App State.
 
 To find the documentation for another version, check out [the releases page](https://github.com/DanielGiljam/nextjs-global-app-state/releases).

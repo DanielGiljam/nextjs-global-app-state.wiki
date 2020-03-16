@@ -1,4 +1,4 @@
-[`lang`] in [`nextjs-global-app-state@2.0.0`][`nextjs-global-app-state`]
+[`lang`] in [`nextjs-global-app-state@2.1.0`][`nextjs-global-app-state`]
 
 ```js
 import lang from "nextjs-global-app-state/lang";
@@ -111,6 +111,6 @@ Describes the shape of string resources.
 [`globalappstatepropertyparameters.getvalues`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/GlobalAppStatePropertyParameters#getValues
 [`appfactory`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory
 [`properties`]: https://github.com/DanielGiljam/nextjs-global-app-state/wiki/appFactory#properties
-[`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.0.0
+[`nextjs-global-app-state`]: https://www.npmjs.com/package/nextjs-global-app-state/v/2.1.0
 [react's context api]: https://reactjs.org/docs/context.html
 [react hooks]: https://reactjs.org/docs/hooks-intro.html
